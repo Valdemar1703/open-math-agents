@@ -1,0 +1,46 @@
+starts.cpp
+min 2 start 1 end 0 length 2 nodes 2 steps 9 sec 0.00
+finished d 1, guaranteed [0,2) witness 1, listed minimal starts 1, visited tree nodes 2, forward steps 9, depth 1, sec 0.00
+min 80 start 2 end 69 length 80 nodes 11 steps 663 sec 0.00
+min 60 start 4 end 49 length 60 nodes 13 steps 795 sec 0.00
+min 40 start 6 end 29 length 40 nodes 15 steps 879 sec 0.00
+min 20 start 8 end 9 length 20 nodes 17 steps 915 sec 0.00
+min 9 start 98 end 97 length 90 nodes 26 steps 1039 sec 0.00
+min 8 start 97 end 96 length 80 nodes 35 steps 1163 sec 0.00
+min 7 start 96 end 95 length 70 nodes 44 steps 1279 sec 0.00
+min 6 start 95 end 94 length 60 nodes 53 steps 1387 sec 0.00
+min 5 start 94 end 93 length 50 nodes 62 steps 1487 sec 0.00
+min 4 start 93 end 92 length 40 nodes 71 steps 1579 sec 0.00
+min 3 start 92 end 91 length 30 nodes 80 steps 1663 sec 0.00
+min 2 start 91 end 90 length 20 nodes 89 steps 1739 sec 0.00
+finished d 2, guaranteed [0,2) witness 91, listed minimal starts 1, visited tree nodes 89, forward steps 1739, depth 17, sec 0.00
+min 109 start 929 end 948 length 946 nodes 65 steps 7721 sec 0.00
+min 109 start 439 end 993 length 838 nodes 70 steps 8633 sec 0.00
+min 109 start 969 end 999 length 946 nodes 86 steps 10782 sec 0.00
+min 109 start 279 end 991 length 706 nodes 89 steps 11432 sec 0.00
+finished d 3, guaranteed [0,109) witness 929, listed minimal starts 4, visited tree nodes 262, forward steps 36270, depth 24, sec 0.00
+min 609 start 1971 end 1990 length 2362 nodes 1650 steps 1528309 sec 0.03
+finished d 4, guaranteed [0,609) witness 1971, listed minimal starts 1, visited tree nodes 1686, forward steps 1563984, depth 24, sec 0.03
+min 1997 start 10414 end 10999 length 9379 nodes 3648 steps 11486745 sec 0.20
+finished d 5, guaranteed [0,1997) witness 10414, listed minimal starts 1, visited tree nodes 5715, forward steps 17880385, depth 29, sec 0.29
+min 9998 start 142400 end 109992 length 164764 nodes 431 steps 21567786 sec 0.39
+min 9998 start 242400 end 109992 length 164757 nodes 432 steps 21570573 sec 0.39
+min 9998 start 45430 end 109991 length 123768 nodes 3279 steps 163431609 sec 2.84
+min 9867 start 100830 end 123992 length 79011 nodes 3605 steps 179659698 sec 3.13
+finished d 6, guaranteed [0,9867) witness 100830, listed minimal starts 1, visited tree nodes 58713, forward steps 1914494426, depth 36, sec 33.26
+
+finished d 7, guaranteed [0,35000) witness -1, listed minimal starts 0, visited tree nodes 194245, forward steps 19550718453, depth 39, sec 372.25
+
+min 89898 start 1000000 end 1109999 length 1066190 nodes 2 steps 2521349 sec 0.08
+min 89898 start 2000000 end 1109999 length 985991 nodes 3 steps 2781988 sec 0.09
+min 79996 start 3000 end 1129992 length 1109525 nodes 355 steps 194036892 sec 4.44
+min 79996 start 178100 end 1119990 length 857258 nodes 1768 steps 848744210 sec 18.47
+min 79996 start 278100 end 1119990 length 838759 nodes 1769 steps 848855489 sec 18.47
+min 79898 start 188100 end 1119990 length 989545 nodes 1772 steps 849844413 sec 18.49
+min 69999 start 161210 end 1129919 length 1030038 nodes 9395 steps 3815976014 sec 80.50
+min 69992 start 1061020 end 1209991 length 832432 nodes 14694 steps 5697076588 sec 118.79
+min 69989 start 1170103 end 1119990 length 887670 nodes 77471 steps 26325315546 sec 531.02
+min 69989 start 2170103 end 1119990 length 887653 nodes 77472 steps 26325358723 sec 531.02
+min 69977 start 27409 end 1119990 length 920301 nodes 116370 steps 39043260398 sec 810.38
+min 69965 start 118614 end 1119990 length 684140 nodes 375327 steps 117286833487 sec 2519.85
+finished d 7, guaranteed [0,69965) witness 118614, listed minimal starts 1, visited tree nodes 569533, forward steps 174058744612, depth 42, sec 3850.91

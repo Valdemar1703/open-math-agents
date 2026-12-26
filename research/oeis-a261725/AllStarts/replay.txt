@@ -1,0 +1,17 @@
+10000 1971 end 1990 count 2362 first miss 609
+child 2971 True last False
+False 1264 1409 recovered? True by 257 next - last [2737, 2727, 2717, 2718, 1718, 718, 708, 709]
+True 1265 1409 recovered? True by 257 next - last [2737, 2727, 2717, 2718, 1718, 718, 708, 709]
+100000 10414 end 10999 count 9379 first miss 1997
+child 20414 True last False
+False 1913 1997 recovered? True by 0 next - last []
+True 1914 1997 recovered? True by 0 next - last []
+1000000 100830 end 123992 count 79011 first miss 9867
+child 200830 True last False
+False 23636 33993 recovered? True by 9137 next - last [19954, 19964, 9964, 9974, 9975, 9976, 9966, 9967]
+True 23637 33993 recovered? True by 9137 next - last [19954, 19964, 9964, 9974, 9975, 9976, 9966, 9967]
+10000000 118614 end 1119990 count 684140 first miss 69965
+child 218614 True last False
+child 1118614 True last False
+False 340401 1049949 recovered? True by 40425 next - last [79968, 79958, 79948, 79947, 79957, 79967, 79966, 79965]
+True 255093 175909 recovered? True by 33348 next - last [79968, 79958, 79948, 79947, 79957, 79967, 79966, 79965]
