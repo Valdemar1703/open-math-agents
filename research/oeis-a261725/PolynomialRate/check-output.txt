@@ -1,0 +1,7 @@
+490 state transitions verified
+D positive coefficients in x-1: 36 constant 1732500 largest 8851872709316
+J positive coefficients in x-1: 37 constant 25616250 largest 788683817036970
+Z(T) factor at most 213273694432273/100000000000000
+asymptotic exponent strictly above 1535940 / 10^7
+upper bound on asymptotic log a/log n 14991373/1000000
+all checks passed
